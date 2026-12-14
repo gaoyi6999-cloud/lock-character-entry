@@ -9,5 +9,6 @@ const formula = [
   "5) QC: upscale 2x, interpolate 24fps, regenerate identity drift with stronger reference weight, export 1080x1920 H.264.",
   "6) FIX: face drifts -> raise reference weight; outfit changes -> anchors first; voice shifts -> reuse same sample."
 ].join(" ");
-writeFileSync(`${out}/entry.txt`, formula);
+writeFileSync(`${out}/entry.txt`, formula + "\n", "utf8");
 console.log(formula);
+console.log("Character locked.");
